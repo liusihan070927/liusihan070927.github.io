@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>个人简历</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:宋体}
+        body{padding:30px;background:#fff}
+        .resume{width:850px;margin:0 auto;border:1px solid #000;padding:25px}
+        .module{border:1px solid #000;padding:15px;margin-bottom:15px}
+        h2{font-size:16px;border-bottom:1px solid #000;padding-bottom:5px;margin-bottom:10px}
+        .base{display:flex;justify-content:space-between}
+        .base-left{width:75%;display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:14px}
+        .base-right{width:120px;display:flex;align-items:center;justify-content:center}
+        .base-right img{width:110px;height:150px;border:1px solid #000;object-fit:cover}
+        ul{padding-left:20px;line-height:1.7;font-size:14px}
+        video{border:1px solid #999;margin-top:6px}
+        a{color:#0055cc}
+        [contenteditable]{outline:none}
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <div class="module">
+            <h2 contenteditable>基本信息</h2>
+            <div class="base">
+                <div class="base-left">
+                    <div contenteditable>姓名：刘思寒</div>
+                    <div contenteditable>性别：女</div>
+                    <div contenteditable>民族：汉</div>
+                    <div contenteditable>出生年月：2007年9月27日</div>
+                    <div contenteditable>政治面貌：群众</div>
+                    <div contenteditable>电话：13513532513</div>
+                    <div contenteditable>邮箱：2209250068@163.com</div>
+                    <div contenteditable>专业：广播电视学</div>
+                    <div contenteditable>毕业院校：淮阴师范学院</div>
+                    <div contenteditable>毕业时间：2029年6月</div>
+                </div>
+                <div class="base-right">
+                    <img src="./zhaopian.jpg">
+                </div>
+            </div>
+        </div>
+
+        <div class="module">
+            <h2 contenteditable>教育背景</h2>
+            <ul>
+                <li contenteditable>填写教育内容</li>
+            </ul>
+        </div>
+
+        <div class="module">
+            <h2 contenteditable>实践经历</h2>
+            <ul>
+                <li contenteditable>填写实践内容</li>
+                <li>网页链接：<a href="https://xxx.com" target="_blank">点击访问</a></li>
+                <li>展示视频：
+                    <!-- 将视频文件命名为 shipin.mp4 放在同级文件夹 -->
+                    <video src="./shipin2.mp4" controls width="280"></video>
+                </li>
+            </ul>
+        </div>
+
+        <div class="module">
+            <h2 contenteditable>校园经历</h2>
+            <ul>
+                <li contenteditable>填写校园经历</li>
+            </ul>
+        </div>
+
+        <div class="module">
+            <h2 contenteditable>技能与自我评价</h2>
+            <ul>
+                <li contenteditable>专业技能</li>
+                <li contenteditable>自我评价</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
